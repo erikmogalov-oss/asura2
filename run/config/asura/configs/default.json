@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "modules": {
+    "AimAssist": {
+      "enabled": false,
+      "expanded": true,
+      "bind": {
+        "key": "key.keyboard.r",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Targets": [
+          "Players",
+          "Mobs"
+        ],
+        "Mode": "Simple",
+        "Yaw Speed": 18.900000000000002,
+        "Pitch Speed": 11.0,
+        "Prediction": 0.0,
+        "Range": 4.7,
+        "Aim Position": "Random",
+        "FOV": 150.0,
+        "Priority": "Mouse",
+        "Vertical Aim": true,
+        "Focus Attacker": true,
+        "Focus Distance": 5.4,
+        "Only While Attack": false,
+        "Only Weapon": false,
+        "Mouse Block": false,
+        "Through Blocks": false,
+        "Half Blocks": true,
+        "In GUI": false,
+        "Tune Speed": 1.0,
+        "Tune Magnet": 1.0,
+        "Tune Yield": 1.0,
+        "Tune Follow": 1.0
+      }
+    },
+    "Ambience": {
+      "enabled": false,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Parts": [
+          "Time",
+          "Fog",
+          "Sky"
+        ],
+        "Time": 12.0,
+        "Fog Color": "#6D70F2",
+        "Fog Distance": 80.0
+      }
+    },
+    "AutoSprint": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Keep Sprint": false,
+        "In Water": false
+      }
+    },
+    "Binds": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Only Enabled": true
+      }
+    },
+    "Cooldowns": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {}
+    },
+    "Potions": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {}
+    },
+    "Swap": {
+      "enabled": false,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Mode": "Both",
+        "Legit": true,
+        "Swap Key": "none"
+      }
+    },
+    "Target HUD": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Players Only": false
+      }
+    },
+    "TriggerBot": {
+      "enabled": false,
+      "expanded": true,
+      "bind": {
+        "key": "key.keyboard.r",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Targets": [
+          "Players",
+          "Naked",
+          "Hostile"
+        ],
+        "Distance": 3.0,
+        "Only Crit": true,
+        "Smart Crit": false,
+        "Cooldown": "Speed",
+        "Time Offset": 0.0,
+        "Attack CD": 1.0,
+        "Random Delay": false,
+        "Sprint": "Norm",
+        "Options": [
+          "Shield Break",
+          "Shield Drop",
+          "Eat Attack",
+          "Ignore Walls"
+        ]
+      }
+    },
+    "Watermark": {
+      "enabled": true,
+      "expanded": false,
+      "bind": {
+        "key": "none",
+        "mode": "TOGGLE"
+      },
+      "settings": {
+        "Info": [
+          "FPS",
+          "Ping",
+          "Server"
+        ]
+      }
+    }
+  },
+  "hud": {
+    "binds": {
+      "x": 312.0,
+      "y": 194.0
+    },
+    "cooldowns": {
+      "x": 128.5,
+      "y": 294.0
+    },
+    "effects": {
+      "x": 32.5,
+      "y": 191.0
+    },
+    "target_hud": {
+      "x": 216.0,
+      "y": 431.0
+    },
+    "watermark": {
+      "x": 8.0,
+      "y": 8.0
+    }
+  }
+}
